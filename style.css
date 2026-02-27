@@ -1,0 +1,66 @@
+
+    table 
+    {
+        width: 70%;
+        height: 30em;
+        border-collapse: collapse;
+    }
+
+    th, td 
+    {
+        border: 1px solid #000000;
+        padding: 8px;
+        text-align: left;
+    }
+
+    th 
+    {
+        background-color: #00eeff;
+    }
+
+    .one
+    {
+        display: block;
+    }
+
+    div.two
+    {
+        text-align: center;
+    }
+    .sar
+    {
+       background-color: rgb(196, 20, 20);
+       color: black;
+    }
+    .ear
+    {
+        background-color: rgb(17, 172, 120);
+        color: black;
+    }
+    .gst
+    {
+        background-color: rgb(10, 173, 138);
+        color: black;
+    }
+
+    @media (min-width: 768px) {
+        table 
+        {
+            table-layout: fixed;
+        }
+
+        td 
+        {
+            width: 20%;
+            
+        }
+    }
+    .result
+    {
+        padding-left: 12em;
+    }
+    .thegivensalt
+    {
+        padding-left: 3em;
+    }
+    

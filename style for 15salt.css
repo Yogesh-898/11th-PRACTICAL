@@ -1,0 +1,42 @@
+
+       table 
+    {
+        width: 70%;
+        border-collapse: collapse;
+    }
+    .gst,.ct
+    {
+        max-height: fit-content;
+    }
+
+    th, td 
+    {
+        border: 1px solid #000000;
+        padding: 8px;
+        text-align: left;
+    }
+
+    th 
+    {
+        background-color: #00eeff;
+    }
+    @media (min-width: 768px) {
+        table 
+        {
+            table-layout: fixed;
+        }
+
+        td 
+        {
+            width: 20%;
+            
+        }
+    }
+    .result
+    {
+        padding-left: 12em;
+    }
+    .thegivensalt
+    {
+        padding-left: 3em;
+    }
